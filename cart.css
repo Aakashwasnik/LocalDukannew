@@ -1,0 +1,81 @@
+body {
+  background: #f4f6fb;
+  font-family: "Segoe UI", sans-serif;
+}
+
+#nav1 {
+  background: linear-gradient(90deg, #1c3481, #0d6efd);
+  padding: 12px 0;
+}
+
+.cart-section {
+  padding: 40px 0;
+}
+
+.cart-section h2 {
+  color: #1c3481;
+  font-weight: bold;
+}
+
+.footer {
+  background: #1c3481;
+  color: #fff;
+  padding: 12px 0;
+  
+}
+#po{
+  /* ===== PLACED ORDER BUTTON ===== */
+
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  border: none;
+  padding: 12px 28px;
+  margin: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 20px rgba(40, 167, 69, 0.35);
+}
+
+#po a{
+   text-decoration: none;
+   color: #fff;
+}
+
+/* Hover effect */
+.placed-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(40, 167, 69, 0.5);
+  background: linear-gradient(135deg, #34ce57, #218838);
+}
+
+/* Active (click) */
+.placed-order-btn:active {
+  transform: scale(0.97);
+  box-shadow: 0 5px 12px rgba(40, 167, 69, 0.4);
+}
+
+/* Disabled state */
+.placed-order-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.btn-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+/* Responsive (mobile) */
+@media (max-width: 576px) {
+  .placed-order-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+  }
+}
+

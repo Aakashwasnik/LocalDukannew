@@ -1,0 +1,54 @@
+/* ===== GLOBAL ===== */
+body {
+  background: #f8f9fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== NAVBAR ===== */
+#nav1 {
+  background: linear-gradient(90deg, #1c3481, #0d6efd);
+  padding: 12px 0;
+}
+
+/* ===== REGISTER SECTION ===== */
+.register-section {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+}
+
+.register-card {
+  background: #fff;
+  padding: 35px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.register-card h2 {
+  color: #1c3481;
+  font-weight: bold;
+}
+
+.form-control {
+  border-radius: 10px;
+}
+
+.btn-warning {
+  padding: 12px;
+  font-weight: bold;
+  border-radius: 30px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  background: #1c3481;
+  color: #fff;
+  padding: 12px 0;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 576px) {
+  .register-card {
+    padding: 25px;
+  }
+}

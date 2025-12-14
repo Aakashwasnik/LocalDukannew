@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Local Dukan</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar navbar-expand-lg navbar-dark" id="nav1">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="index.html">Local Dukan</a>
+  </div>
+</nav>
+
+<!-- ===== LOGIN SECTION ===== -->
+<section class="login-section">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-5">
+
+        <div class="login-card">
+          <h2 class="text-center mb-3">Shopkeeper Login</h2>
+          <p class="text-center text-muted mb-4">
+            Login to manage your local shop
+          </p>
+
+          <form id="loginForm">
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" id="loginEmail" required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Mobile Number</label>
+              <input type="tel" class="form-control" id="loginMobile" required>
+            </div>
+
+            <button type="submit" class="btn btn-warning w-100">
+             <a href="dashboard.html"> Login</a>
+            </button>
+          </form>
+
+          <p class="text-center mt-3">
+            New shop? <a href="register.html">Register here</a>
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer text-center">
+  <p class="mb-0">© 2025 Local Dukan | Vocal for Local 🇮🇳</p>
+</footer>
+
+<script src="login.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

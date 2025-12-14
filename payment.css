@@ -1,0 +1,80 @@
+body {
+  background: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ===== PAYMENT SECTION ===== */
+.payment-section {
+  min-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.payment-card {
+  background: #fff;
+  width: 100%;
+  max-width: 420px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+.payment-card h2 {
+  color: #1c3481;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+/* ===== SUMMARY ===== */
+.summary {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.summary p,
+.summary h4 {
+  display: flex;
+  justify-content: space-between;
+}
+
+.summary h4 {
+  color: #28a745;
+}
+
+/* ===== BUTTON ===== */
+.placed-order-btn {
+  width: 100%;
+  background: linear-gradient(135deg, #28a745, #1e7e34);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.placed-order-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(40, 167, 69, 0.5);
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 10px;
+  background: #1c3481;
+  color: #fff;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 576px) {
+  .payment-card {
+    margin: 15px;
+  }
+}
